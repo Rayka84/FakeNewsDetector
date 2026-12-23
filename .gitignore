@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+models/*.pkl
+.venv/
+build/ 
+dist/ 
+*.spec 
+dist/ 
+build/ 
+*.spec 
+*.exe 
